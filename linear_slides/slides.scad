@@ -1,4 +1,6 @@
 include <bosl2/std.scad>
 
-cube([64,32,5], anchor=BOTTOM);
-translate([0,0,5]) cube([64,8.2,5], anchor=BOTTOM);
+$fn=60;
+
+cuboid([64,32,5], rounding=1, anchor=BOTTOM);
+cuboid([64,8.6,10], rounding=1, anchor=BOTTOM);
