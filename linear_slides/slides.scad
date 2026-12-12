@@ -3,7 +3,7 @@ include <bosl2/std.scad>
 $fn=60;
 module slide(y,l) {
     translate([0,0,-8]) {
-        translate([0,y,0]) cuboid([80,40+l,5], rounding=1, anchor=BOTTOM);
+        translate([0,y,0]) cuboid([64,40+l,5], rounding=1, anchor=BOTTOM);
         cuboid([64,32,8], rounding=1, anchor=BOTTOM);
         cuboid([64,8.4,13], rounding=1, anchor=BOTTOM);
     }
